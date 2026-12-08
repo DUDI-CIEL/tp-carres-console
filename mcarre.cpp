@@ -22,6 +22,15 @@ int main() {
 	c1.Deplacer(10, -5);
 	c1.afficher();
 
+	// Question 6 : Tableau de 4 carrés
+	CCarre tab[4];
+	for (int i = 0; i < 4; i++) {
+		tab[i].setsx(i * 10);
+		tab[i].setsy(i * 20);
+		tab[i].setcote(25 + i * 5);
+		tab[i].afficher();
+	}
+
 
 	return 0;
 }
