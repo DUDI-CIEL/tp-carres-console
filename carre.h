@@ -21,6 +21,9 @@ public:
     // Entrées : direction (char), saut (int) | Sortie : aucune
 	void Deplacer(char direction, int saut);
 
+	// Question 5 : Surcharge de Deplacer par vecteur (dx, dy)
+// Entrées : dx (int), dy (int) | Sortie : aucune
+	void Deplacer(int dx, int dy);
 
 };
 

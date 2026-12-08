@@ -18,6 +18,10 @@ int main() {
 	c1.Deplacer('s', 15);
 	c1.afficher();
 
+	// Question 5 : Test surcharge Deplacer vecteur
+	c1.Deplacer(10, -5);
+	c1.afficher();
+
 
 	return 0;
 }

@@ -21,3 +21,8 @@ void CCarre::Deplacer(char direction, int saut) {
     else if (direction == 'o') sx -= saut; // Ouest (gauche)
     else if (direction == 'e') sx += saut; // Est (droite)
 }
+// Question 5
+void CCarre::Deplacer(int dx, int dy) {
+    sx += dx;
+    sy += dy;
+}
