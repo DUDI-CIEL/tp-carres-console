@@ -25,5 +25,12 @@ public:
 // Entrées : dx (int), dy (int) | Sortie : aucune
 	void Deplacer(int dx, int dy);
 
+	// Question 7 : Constructeurs
+// Constructeur par défaut : initialise tout à 0
+	CCarre();
+	// Constructeur paramétré : initialise sx, sy et cote
+	CCarre(int sx1, int sy1, int cote1);
+
+
 };
 

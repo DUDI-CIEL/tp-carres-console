@@ -30,6 +30,9 @@ int main() {
 		tab[i].setcote(25 + i * 5);
 		tab[i].afficher();
 	}
+	// Question 7 : Test constructeur paramétré
+	CCarre c2(100, 150, 80);
+	c2.afficher();
 
 
 	return 0;
