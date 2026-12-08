@@ -9,8 +9,9 @@ int main() {
 	c1.setsy(20);
 	c1.setcote(50);
 	c1.afficher();
+
+	// Question 3 : Test des Getters
+	cout << "Getters -> sx=" << c1.Getsx() << ", sy=" << c1.Getsy() << ", cote=" << c1.Getcote() << endl;
+
 	return 0;
-
-
-
 }

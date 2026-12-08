@@ -12,8 +12,12 @@ public:
 	void setcote(int cote1);// ajoute la valuer de cote1 a cote
 	void afficher(); //affixche les caratéristiques du carré
 
+	//Q3
+	int Getsx(); //retourne la coordonné de sx
+	int Getsy(); //retourne la coordonné de sy
+	int Getcote(); //retourne la coordonné du côté
+
 
 
 };
-
 

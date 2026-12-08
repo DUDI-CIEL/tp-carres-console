@@ -7,5 +7,9 @@ void CCarre::setsy(int sy1) { sy = sy1; }
 void CCarre::setcote(int cote1) { cote = cote1; }
 
 void CCarre::afficher() {
-	cout << "Carre : sx= " << sx << ",sy= " << ",cote= " << " px" << endl;
+	cout << "Carre : sx = " << sx << ",sy = " << sy << ",cote = " << cote << " px" << endl;
 }
+// Question 3
+int CCarre::Getsx() { return sx; }
+int CCarre::Getsy() { return sy; }
+int CCarre::Getcote() { return cote; }
