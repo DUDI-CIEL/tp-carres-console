@@ -6,4 +6,14 @@ private:
 	int sy; // coordoné de y
 	int cote; // longueur de la cote
 
+public:
+	void setsx(int sx1); // ajoute la valeur sx1 a sx
+	void setsy(int sy1); // ajoute la valeur de sy1 a sy
+	void setcote(int cote1);// ajoute la valuer de cote1 a cote
+	void afficher(); //affixche les caratéristiques du carré
+
+
+
 };
+
+
