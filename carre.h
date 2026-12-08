@@ -17,6 +17,9 @@ public:
 	int Getsy(); //retourne la coordonné de sy
 	int Getcote(); //retourne la coordonné du côté
 
+	// Question 4 : Déplace le carré selon une direction ('n','s','e','o') et un saut
+    // Entrées : direction (char), saut (int) | Sortie : aucune
+	void Deplacer(char direction, int saut);
 
 
 };

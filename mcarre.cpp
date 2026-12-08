@@ -13,5 +13,11 @@ int main() {
 	// Question 3 : Test des Getters
 	cout << "Getters -> sx=" << c1.Getsx() << ", sy=" << c1.Getsy() << ", cote=" << c1.Getcote() << endl;
 
+
+	// Question 4 : Test Deplacer directionnel
+	c1.Deplacer('s', 15);
+	c1.afficher();
+
+
 	return 0;
 }
